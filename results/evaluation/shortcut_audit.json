@@ -1,0 +1,173 @@
+{
+  "groups": [
+    {
+      "generator": "DALLE3",
+      "n": 200,
+      "formats": {
+        "PNG": 200
+      },
+      "width": {
+        "count": 200.0,
+        "mean": 1077.76,
+        "std": 196.44463564671818,
+        "min": 1024.0,
+        "25%": 1024.0,
+        "50%": 1024.0,
+        "75%": 1024.0,
+        "max": 1792.0
+      },
+      "height": {
+        "count": 200.0,
+        "mean": 1093.12,
+        "std": 220.3391301183398,
+        "min": 1024.0,
+        "25%": 1024.0,
+        "50%": 1024.0,
+        "75%": 1024.0,
+        "max": 1792.0
+      },
+      "jpeg_quality_estimate": {
+        "count": 0.0,
+        "mean": null,
+        "std": null,
+        "min": null,
+        "25%": null,
+        "50%": null,
+        "75%": null,
+        "max": null
+      }
+    },
+    {
+      "generator": "SD1.4",
+      "n": 200,
+      "formats": {
+        "PNG": 200
+      },
+      "width": {
+        "count": 200.0,
+        "mean": 512.0,
+        "std": 0.0,
+        "min": 512.0,
+        "25%": 512.0,
+        "50%": 512.0,
+        "75%": 512.0,
+        "max": 512.0
+      },
+      "height": {
+        "count": 200.0,
+        "mean": 512.0,
+        "std": 0.0,
+        "min": 512.0,
+        "25%": 512.0,
+        "50%": 512.0,
+        "75%": 512.0,
+        "max": 512.0
+      },
+      "jpeg_quality_estimate": {
+        "count": 0.0,
+        "mean": null,
+        "std": null,
+        "min": null,
+        "25%": null,
+        "50%": null,
+        "75%": null,
+        "max": null
+      }
+    },
+    {
+      "generator": "SDXL",
+      "n": 200,
+      "formats": {
+        "PNG": 200
+      },
+      "width": {
+        "count": 200.0,
+        "mean": 1123.84,
+        "std": 305.2615558622429,
+        "min": 704.0,
+        "25%": 896.0,
+        "50%": 1088.0,
+        "75%": 1360.0,
+        "max": 1728.0
+      },
+      "height": {
+        "count": 200.0,
+        "mean": 956.8,
+        "std": 252.824526512026,
+        "min": 576.0,
+        "25%": 704.0,
+        "50%": 960.0,
+        "75%": 1152.0,
+        "max": 1408.0
+      },
+      "jpeg_quality_estimate": {
+        "count": 0.0,
+        "mean": null,
+        "std": null,
+        "min": null,
+        "25%": null,
+        "50%": null,
+        "75%": null,
+        "max": null
+      }
+    },
+    {
+      "generator": "real",
+      "n": 200,
+      "formats": {
+        "JPEG": 200
+      },
+      "width": {
+        "count": 200.0,
+        "mean": 577.1,
+        "std": 90.28664570112117,
+        "min": 300.0,
+        "25%": 499.0,
+        "50%": 640.0,
+        "75%": 640.0,
+        "max": 640.0
+      },
+      "height": {
+        "count": 200.0,
+        "mean": 494.81,
+        "std": 96.24217725829507,
+        "min": 196.0,
+        "25%": 427.0,
+        "50%": 480.0,
+        "75%": 612.0,
+        "max": 640.0
+      },
+      "jpeg_quality_estimate": {
+        "count": 200.0,
+        "mean": 93.98,
+        "std": 3.1125616782651955,
+        "min": 80.0,
+        "25%": 90.0,
+        "50%": 96.0,
+        "75%": 96.0,
+        "max": 96.0
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "generator": "SD1.4",
+      "format_total_variation": 1.0,
+      "pixel_area_ks": 0.84,
+      "large_difference": true
+    },
+    {
+      "generator": "SDXL",
+      "format_total_variation": 1.0,
+      "pixel_area_ks": 1.0,
+      "large_difference": true
+    },
+    {
+      "generator": "DALLE3",
+      "format_total_variation": 1.0,
+      "pixel_area_ks": 1.0,
+      "large_difference": true
+    }
+  ],
+  "note": "Quality is estimated from quantization tables, not recovered encoder settings. Q90 control equalizes final encoding only; prior JPEG and size confounds remain."
+}

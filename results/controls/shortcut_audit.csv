@@ -1,0 +1,9 @@
+variant,generator,label,format,width,height,n
+matched512_jpeg_q90,DALLE3,1,JPEG,512,512,200
+matched512_jpeg_q90,SD1.4,1,JPEG,512,512,200
+matched512_jpeg_q90,SDXL,1,JPEG,512,512,200
+matched512_jpeg_q90,real,0,JPEG,512,512,200
+matched512_png,DALLE3,1,PNG,512,512,200
+matched512_png,SD1.4,1,PNG,512,512,200
+matched512_png,SDXL,1,PNG,512,512,200
+matched512_png,real,0,PNG,512,512,200

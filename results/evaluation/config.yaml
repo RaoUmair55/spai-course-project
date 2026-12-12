@@ -1,0 +1,287 @@
+AMP_OPT_LEVEL: ''
+AUG:
+  AUTO_AUGMENT: rand-m9-mstd0.5-inc1
+  BLUR_PROB: 0.25
+  COLOR_JITTER: 0.0
+  COLOR_JITTER_BRIGHTNESS_RANGE: &id001
+  - 0.8
+  - 1.2
+  COLOR_JITTER_CONTRAST_RANGE: *id001
+  COLOR_JITTER_HUE_RANGE:
+  - -0.1
+  - 0.1
+  COLOR_JITTER_SATURATION_RANGE: *id001
+  CUTMIX: 1.0
+  CUTMIX_MINMAX: null
+  GAUSSIAN_BLUR_LIMIT:
+  - 3
+  - 9
+  GAUSSIAN_BLUR_PROB: 0.5
+  GAUSSIAN_BLUR_SIGMA:
+  - 0.01
+  - 0.5
+  GAUSSIAN_NOISE_PROB: 0.5
+  HORIZONTAL_FLIP_PROB: 0.5
+  JPEG_COMPRESSION_PROB: 0.5
+  JPEG_MAX_QUALITY: 100
+  JPEG_MIN_QUALITY: 50
+  MAX_CROP_AREA: 1.0
+  MIN_CROP_AREA: 0.2
+  MIXUP: 0.8
+  MIXUP_MODE: batch
+  MIXUP_PROB: 1.0
+  MIXUP_SWITCH_PROB: 0.5
+  RECOUNT: 1
+  REMODE: pixel
+  REPROB: 0.25
+  ROTATION_DEGREES: 90
+  ROTATION_PROB: 0.5
+  SHARPEN_ALPHA_RANGE:
+  - 0.01
+  - 0.4
+  SHARPEN_LIGHTNESS_RANGE:
+  - 0.95
+  - 1
+  SHARPEN_PROB: 0.0
+  VERTICAL_FLIP_PROB: 0.5
+  WEBP_COMPRESSION_PROB: 0.0
+  WEBP_MAX_QUALITY: 100
+  WEBP_MIN_QUALITY: 50
+BASE:
+- ''
+DATA:
+  AUGMENTED_VIEWS: 4
+  BATCH_SIZE: 128
+  BLUR:
+    BETA_GAUSSIAN:
+    - 0.5
+    - 4
+    BETA_PLATEAU:
+    - 1
+    - 2
+    KERNEL_LIST:
+    - iso
+    - aniso
+    - generalized_iso
+    - generalized_aniso
+    - plateau_iso
+    - plateau_aniso
+    - sinc
+    KERNEL_PROB:
+    - 0.405
+    - 0.225
+    - 0.108
+    - 0.027
+    - 0.108
+    - 0.027
+    - 0.1
+    KERNEL_SIZE:
+    - 7
+    - 9
+    - 11
+    - 13
+    - 15
+    - 17
+    - 19
+    - 21
+    ROTATE_ANGLE:
+    - -3.1416
+    - 3.1416
+    SIGMA_X:
+    - 0.2
+    - 3
+    SIGMA_Y:
+    - 0.2
+    - 3
+  CSV_ROOT: ''
+  DATASET: csv_sid
+  DATA_PATH: ''
+  FILTER_TYPE: mfm
+  IMG_SIZE: 224
+  INTERPOLATION: bicubic
+  LMDB_PATH: null
+  MASK_RADIUS1: 16
+  MASK_RADIUS2: 999
+  MIN_CROP_SCALE: 0.2
+  NOISE:
+    GAUSSIAN_GRAY_NOISE_PROB: 0.4
+    GAUSSIAN_SIGMA:
+    - 1
+    - 30
+    POISSON_GRAY_NOISE_PROB: 0.4
+    POISSON_SCALE:
+    - 0.05
+    - 3
+    PROB:
+    - 0.5
+    - 0.5
+    TYPE:
+    - gaussian
+    - poisson
+  NUM_WORKERS: 8
+  PIN_MEMORY: true
+  PREFETCH_FACTOR: 2
+  SAMPLE_RATIO: 0.5
+  SR_FACTOR: 8
+  TEST_BATCH_SIZE: null
+  TEST_DATA_CSV_ROOT: []
+  TEST_DATA_PATH: []
+  TEST_PREFETCH_FACTOR: 1
+  VAL_BATCH_SIZE: null
+  VAL_PREFETCH_FACTOR: null
+EVAL_MODE: false
+LOCAL_RANK: 0
+MODEL:
+  CLS_HEAD:
+    MLP_RATIO: 3
+  DROP_PATH_RATE: 0.1
+  DROP_RATE: 0.0
+  FEATURE_EXTRACTION_BATCH: 8
+  FRE:
+    DISABLE_RECONSTRUCTION_SIMILARITY: false
+    MASKING_RADIUS: 16
+    ORIGINAL_IMAGE_FEATURES_BRANCH: true
+    PROJECTOR_LAST_LAYER_ACTIVATION_TYPE: null
+  FREQ_LOSS:
+    AVE_SPECTRUM: false
+    BATCH_MATRIX: false
+    LOG_MATRIX: false
+    LOSS_GAMMA: 1.0
+    MATRIX_GAMMA: 1.0
+    PATCH_FACTOR: 1
+    WITH_MATRIX: false
+  LABEL_SMOOTHING: 0.1
+  NAME: finetune
+  NUM_CLASSES: 2
+  PATCH_VIT:
+    ATTN_EMBED_DIM: 1536
+    MINIMUM_PATCHES: 4
+    NUM_HEADS: 12
+    PATCH_STRIDE: 224
+  RECOVER_TARGET_TYPE: normal
+  REQUIRED_NORMALIZATION: positive_0_1
+  RESNET:
+    IN_CHANS: 3
+    LAYERS:
+    - 3
+    - 4
+    - 6
+    - 3
+  RESOLUTION_MODE: arbitrary
+  RESUME: ''
+  SID_APPROACH: freq_restoration
+  SID_DROPOUT: 0.5
+  SWIN:
+    APE: false
+    DEPTHS:
+    - 2
+    - 2
+    - 6
+    - 2
+    EMBED_DIM: 96
+    IN_CHANS: 3
+    MLP_RATIO: 4.0
+    NUM_HEADS:
+    - 3
+    - 6
+    - 12
+    - 24
+    PATCH_NORM: true
+    PATCH_SIZE: 4
+    QKV_BIAS: true
+    QK_SCALE: null
+    WINDOW_SIZE: 7
+  TYPE: vit
+  VIT:
+    DECODER:
+      DEPTH: 0
+      EMBED_DIM: 512
+      NUM_HEADS: 16
+    DEPTH: 12
+    EMBED_DIM: 768
+    FEATURES_PROCESSOR: rine
+    INIT_VALUES: null
+    INTERMEDIATE_LAYERS:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    IN_CHANS: 3
+    MLP_RATIO: 4
+    NUM_HEADS: 12
+    PATCH_POOLING: mean
+    PATCH_PROJECTION: true
+    PATCH_PROJECTION_PER_FEATURE: true
+    PATCH_SIZE: 16
+    PROJECTION_DIM: 1024
+    PROJECTION_LAYERS: 2
+    QKV_BIAS: true
+    USE_APE: true
+    USE_FPE: false
+    USE_INTERMEDIATE_LAYERS: true
+    USE_MEAN_POOLING: true
+    USE_RPB: false
+    USE_SHARED_RPB: false
+MODEL_WEIGHTS: mfm
+OUTPUT: ''
+PRETRAINED: ''
+PRINT_FREQ: 100
+SAVE_FREQ: 10
+SEED: 42
+TAG: default
+TEST:
+  CROP: true
+  EXPORT_IMAGE_PATCHES: false
+  GAUSSIAN_BLUR: false
+  GAUSSIAN_BLUR_KERNEL_SIZE: 3
+  GAUSSIAN_NOISE: false
+  GAUSSIAN_NOISE_SIGMA: 1.0
+  JPEG_COMPRESSION: false
+  JPEG_QUALITY: 100
+  MAX_SIZE: null
+  ORIGINAL_RESOLUTION: true
+  SCALE: false
+  SCALE_FACTOR: 1.0
+  VIEWS_GENERATION_APPROACH: null
+  VIEWS_REDUCTION_APPROACH: mean
+  WEBP_COMPRESSION: false
+  WEBP_QUALITY: 100
+THROUGHPUT_MODE: false
+TRAIN:
+  ACCUMULATION_STEPS: 1
+  AUTO_RESUME: true
+  BASE_LR: 0.0005
+  CLIP_GRAD: null
+  EPOCHS: 35
+  LAYER_DECAY: 0.8
+  LOSS: bce
+  LR_SCHEDULER:
+    DECAY_EPOCHS: 30
+    DECAY_RATE: 0.1
+    GAMMA: 0.1
+    MULTISTEPS: []
+    NAME: cosine
+  MIN_LR: 2.5e-07
+  MODE: supervised
+  OPTIMIZER:
+    BETAS:
+    - 0.9
+    - 0.999
+    EPS: 1.0e-08
+    MOMENTUM: 0.9
+    NAME: adamw
+  SCALE_LR: false
+  START_EPOCH: 0
+  TRIPLET_LOSS_MARGIN: 0.5
+  USE_CHECKPOINT: false
+  WARMUP_EPOCHS: 5
+  WARMUP_LR: 2.5e-07
+  WEIGHT_DECAY: 0.05

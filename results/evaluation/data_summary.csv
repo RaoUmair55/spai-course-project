@@ -1,0 +1,5 @@
+source,generator,label,format,n,bytes,width_min,width_median,width_max,height_min,height_median,height_max
+COCO-test2017,real,0,JPEG,200,33243564,300,640.0,640,196,480.0,640
+Synthbuster-v1,DALLE3,1,PNG,200,438724981,1024,1024.0,1792,1024,1024.0,1792
+Synthbuster-v1,SD1.4,1,PNG,200,108639146,512,512.0,512,512,512.0,512
+Synthbuster-v1,SDXL,1,PNG,200,334337452,704,1088.0,1728,576,960.0,1408

@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "bootstrap_replicates": 2000,
+  "scores_checked": 3200,
+  "controls_scores": 1600,
+  "same_original_manifest": true,
+  "same_config": true,
+  "same_checkpoint": true,
+  "all_point_metrics_recomputed": true,
+  "final_formats_and_sizes_matched": true,
+  "bootstrap": "Paired stratified image bootstrap, same real pool across generators and same indices across variants; percentile 95% intervals.",
+  "limitation": "No fresh baseline inference regression check; transformed image hashes were checked during Kaggle inference, images not downloaded locally."
+}

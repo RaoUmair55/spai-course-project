@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "subset_size": 200,
+  "bootstraps": 2000,
+  "fingerprint": "6899781c90a20a528244f7088434703031f2de7188d64f08c6d4fc04b5da2c0a",
+  "checkpoint_sha256": "24159f27d7c8c2cd0cb6c4019189eb89ad0874a0d9d15f8dc9afd39ca9648a55",
+  "torch": "2.11.0+cu130",
+  "gpu": "Tesla T4",
+  "source_commit": "8ff7b3b6779b4fcb43cf313471d9cb1c62d129a4"
+}

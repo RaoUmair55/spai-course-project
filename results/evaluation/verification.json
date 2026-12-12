@@ -1,0 +1,12 @@
+{
+  "manifest_rows": 800,
+  "score_rows": 1600,
+  "selection_matches": true,
+  "no_duplicate_paths": true,
+  "no_duplicate_content": true,
+  "point_metrics_recomputed": true,
+  "bootstrap_intervals_recomputed": true,
+  "bootstrap_method": "Independent rank-sum AUC check, seed 42, 2000 stratified replicates with shared real pool",
+  "fingerprint_matches": true,
+  "strict_json_valid": true
+}

@@ -1,0 +1,2 @@
+# Preserve result and config bytes used by recorded SHA256 fingerprints.
+* -text

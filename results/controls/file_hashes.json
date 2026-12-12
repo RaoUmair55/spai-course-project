@@ -1,0 +1,20 @@
+{
+  "all_metrics.csv": "cf842adc89c0a95cb92bfd2ce51177f38beff5f1245295a3904019d5789f2c89",
+  "auc_comparison.csv": "d833bd1f2b2cea786e592c903f1a3c3937d59029a01153ecd739d2314991da97",
+  "config.yaml": "70bc9d40706f3087daa5d742d27a9bef609ef9c3f795eeb2210f3f4f04bf85cf",
+  "control_sizes.py": "dc3df223edb4d88bae2226508bb58e2240c3f0bded2b2aa6226ed7630dcca63e",
+  "evaluate.py": "b106374d5087cc6c257d85706696fb474159d04aafd1e20dde3dd3bd10f8055d",
+  "manifest.csv": "0364978875c3bcb77477e43f9ee3d6ad4ef5db57802772895a32fad7b5fdc50f",
+  "metrics.csv": "fc32694688fb7e81da89f0b84dd9f5523529ee38a57425105e3f55014bbd51cb",
+  "metrics.json": "d576f03a78a63fb4117c7f24b5b7a99da411577ba106a584ba8f5d4a2e0cdae8",
+  "paired_comparison.csv": "6cb81c3489d8ba198c6f94e8b0aef9feb0040fa133a678d89104a5158353dc4b",
+  "paired_comparison.json": "15046c2f171244d6c549755d4224fb9131452212f7963be13cf49706cabd0583",
+  "pip-freeze.txt": "c9bfb362768e32dbe02cbdf67007c09e62815fd3fca6bc01a21de414225d65dc",
+  "protocol.json": "3fbad2fdbcf9f0e918ae9ae7f8e8bdf2cd3b974195a18f279f30367e69dd7f3e",
+  "REPORT.md": "4ac8c73b136ee65d2a79e365db23deff0f9557a4db80a8b3cbcd36b1ae8a5996",
+  "run.json": "45bf25cf83a9819595fb2c36976a4a40d63a58be095ed9020c12ac6dbdb8ef89",
+  "scores.csv": "a02a8fbe7ddc436e7063bebefb488afa54452b8a356711b680adde2d5ccba599",
+  "shortcut_audit.csv": "326ea9b65d409ef4f37473031dea357c41e36f43c5354b185f45cd8fcd47e347",
+  "transformed_manifest.csv": "e339b816d6428c7230d391154df68675df1ad02376c74c4a8e3e35b40fceb78a",
+  "verification.json": "0de2d857ea827db9768edb20e3a03971cc848884fd96aca9a2351e2d0c1de343"
+}

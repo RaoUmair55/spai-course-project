@@ -1,0 +1,7 @@
+variant,generator,tn,fp,fn,tp
+jpeg_q90,SD1.4,185,15,1,199
+jpeg_q90,SDXL,185,15,8,192
+jpeg_q90,DALLE3,185,15,23,177
+native,SD1.4,197,3,0,200
+native,SDXL,197,3,8,192
+native,DALLE3,197,3,47,153

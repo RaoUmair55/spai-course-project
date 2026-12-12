@@ -1,0 +1,11 @@
+{
+  "seed": 42,
+  "size": 512,
+  "variants": [
+    "matched512_png",
+    "matched512_jpeg_q90"
+  ],
+  "resize": "Pillow ImageOps.fit bicubic, aspect-preserving resize and center crop",
+  "baseline_manifest_sha256": "0364978875c3bcb77477e43f9ee3d6ad4ef5db57802772895a32fad7b5fdc50f",
+  "limitation": "Final size and encoding matched; earlier compression and resampling histories remain."
+}

@@ -1,0 +1,7 @@
+variant,generator,auc,paper_auc_five_real_sources,gap_to_paper,tolerance_absolute_auc,within_descriptive_tolerance,protocol_matches_paper
+jpeg_q90,SD1.4,0.9988,0.996,0.0028,0.02,True,False
+jpeg_q90,SDXL,0.9873,0.974,0.0132999999999999,0.02,True,False
+jpeg_q90,DALLE3,0.968325,0.902,0.0663249999999999,0.02,False,False
+native,SD1.4,0.999975,0.996,0.0039749999999999,0.02,True,False
+native,SDXL,0.9974,0.974,0.0234,0.02,False,False
+native,DALLE3,0.98385,0.902,0.0818499999999998,0.02,False,False
